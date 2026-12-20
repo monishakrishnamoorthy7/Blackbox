@@ -532,10 +532,10 @@ The current software prototype uses a **local append-only hash-chain ledger**. I
 
 | Team member | Role / contribution |
 |---|---|
-| A. Darius | Team lead |
-| Roshini K | Individual contribution details to be added |
-| Revati S | Individual contribution details to be added |
-| Siddiksha Vatsalya Nacciar K | Individual contribution details to be added |
+| A. Darius | Team lead |Project planning, system architecture, research, prototype design, testing and performance evaluation.
+| Revati S | Software & CyberSecurity Lead|Backend development, API integration, dashboard functionality, database integration and evidence integrity.
+| Roshini K | Embedded Systems & Hardware Lead |ESP32-S3 integration, sensor interfacing, GPS and GSM integration, crash detection and hardware testing.
+| Siddiksha Vatsalya Nacciar K | IoT & Data Intelligence Lead | IoT telemetry, sensor data collection, GPS tracking, real-time monitoring and accident data analysis. |
 
 The project submission identifies the team members but does not provide a verified individual task breakdown. Update the contribution column with each member's actual work before final submission.
 
